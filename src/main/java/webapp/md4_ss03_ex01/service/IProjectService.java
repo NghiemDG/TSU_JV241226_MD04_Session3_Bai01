@@ -6,4 +6,7 @@ import java.util.List;
 
 public interface IProjectService {
     List<Project> getProjects();
+    void addProject(Project project);
+    int maxId();
+
 }
